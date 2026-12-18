@@ -1,2 +1,1 @@
-# ai-workshop.github.io
-AI workshop
+# workshop.github.io
